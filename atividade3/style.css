@@ -1,0 +1,34 @@
+body {
+  font-family: Arial;
+  background-color: #f00707;
+  margin: 0;
+}
+
+header {
+  background-color: #1505f5;
+  color: rgb(20, 20, 20);
+  padding: 10px;
+}
+
+nav ul {
+  list-style: none;
+  padding: 0;
+}
+
+nav ul li {
+  display: inline;
+  margin-right: 10px;
+}
+
+nav a {
+  color: rgb(7, 7, 7);
+  text-decoration: none;
+}
+
+section {
+  padding: 15px;
+}
+
+img {
+  margin: 10px 0;
+}
